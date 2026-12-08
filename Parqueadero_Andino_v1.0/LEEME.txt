@@ -1,0 +1,20 @@
+Taller final de Pruebas de Software · Parqueadero Andino (sistema ficticio)
+Docente: Luis Fernando Vera Jaimes · ESEIT 2026-2
+
+Qué hay aquí
+  pom.xml                    Proyecto Maven (Java 17, JUnit 5 y JaCoCo para la cobertura)
+  src/main/java/...          El sistema que usted va a probar (versión 1.0 recibida)
+  src/test/java/...          RelojFalso (reloj controlable) y EjemploTest (dos pruebas de ejemplo)
+
+Cómo abrirlo
+  IntelliJ IDEA, Eclipse o Visual Studio Code: abra la carpeta como proyecto Maven (File > Open > pom.xml).
+  Se requiere JDK 17 o superior.
+
+Cómo ejecutar las pruebas (terminal, dentro de esta carpeta)
+  mvn test
+  Informe de cobertura: abra target/site/jacoco/index.html en el navegador.
+
+Reglas
+  - No modifique src/main hasta la fase de corrección (fase 6). Antes de corregir haga una copia de la carpeta.
+  - Sus pruebas van en src/test/java/edu/eseit/parqueadero (clases cuyo nombre termina en Test).
+  - Todos los datos, nombres y marcas son ficticios.
